@@ -1,6 +1,6 @@
 # Class 5 — Hands and a Clock
 
-**The Brain That Runs a Company, Part 5 of 7.** Your brain stops waiting for you to ask:
+**The Brain That Runs a Company, Part 5.** Your brain stops waiting for you to ask:
 a digest at 7am, and replies it writes but does not send.
 
 > **Student front door: https://roughboy99.github.io/brain-class-05/**
@@ -152,6 +152,7 @@ produce the same hash — a mismatch means the sources moved, not that the clock
 | **5 · Hands and a Clock** | **The digest, and draft-don't-send** | **here** |
 | 6 · The Graph | What connects to what | [brain-class-06](https://roughboy99.github.io/brain-class-06/) |
 | 7 · A Clock It Can Read | Your real calendar, both directions | [brain-class-07](https://roughboy99.github.io/brain-class-07/) |
+| **8 · Make It a Project** | History, versions, and a README | [brain-class-08](https://roughboy99.github.io/brain-class-08/) |
 | — · Content Mate | The public voice — optional, in the classroom | [brain-content-mate](https://roughboy99.github.io/brain-content-mate/) |
 
 ---
